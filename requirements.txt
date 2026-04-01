@@ -1,0 +1,10 @@
+flask
+opencv-python
+numpy
+ultralytics
+cvzone
+pillow
+requests
+scipy
+filterpy
+lap
